@@ -1,0 +1,14 @@
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\bin\Debug\net8.0\MathFunctions-in-CSharp.exe
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\bin\Debug\net8.0\MathFunctions-in-CSharp.deps.json
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\bin\Debug\net8.0\MathFunctions-in-CSharp.runtimeconfig.json
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\bin\Debug\net8.0\MathFunctions-in-CSharp.dll
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\bin\Debug\net8.0\MathFunctions-in-CSharp.pdb
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.AssemblyInfoInputs.cache
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.AssemblyInfo.cs
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.csproj.CoreCompileInputs.cache
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.dll
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\refint\MathFunctions-in-CSharp.dll
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.pdb
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\MathFunctions-in-CSharp.genruntimeconfig.cache
+C:\temp\projetos\MathFunctions-in-CSharp\MathFunctions-in-CSharp\obj\Debug\net8.0\ref\MathFunctions-in-CSharp.dll
